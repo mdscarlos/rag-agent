@@ -1,0 +1,25 @@
+python-dotenv
+wikipedia
+tiktoken
+neo4j
+streamlit
+fastapi
+PyPDF2
+pydantic
+uvicorn
+sse-starlette
+boto3
+docling
+pymupdf
+requests
+retry
+# missing from the langchain base image?
+langchain-openai
+langchain-community
+langchain-google-genai
+langchain-ollama
+langchain-huggingface
+langchain-aws
+langchain-neo4j
+langchain-docling
+langchain-experimental
